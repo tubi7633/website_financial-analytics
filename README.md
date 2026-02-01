@@ -17,6 +17,7 @@ The codebase includes backend services, frontend UI, and shared components that 
 
 The repository includes multiple components:
 
+/
 ├── FinancialAnalytic.App/ # Main application project
 ├── FinancialAnalytic.Client/ # Frontend client
 ├── FinancialAnalytic.Server/ # Backend API and logic
