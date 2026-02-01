@@ -1,6 +1,6 @@
 # Website Financial Analytics
 
-A website that analyzes financial details of customers and generates personalized financial advice using Machine Learning. :contentReference[oaicite:2]{index=2}
+A website that analyzes financial details of customers and generates personalized financial advice using Machine Learning.
 
 ## 🚀 Overview
 
@@ -17,7 +17,7 @@ The codebase includes backend services, frontend UI, and shared components that 
 
 The repository includes multiple components:
 
-/
+```
 ├── FinancialAnalytic.App/ # Main application project
 ├── FinancialAnalytic.Client/ # Frontend client
 ├── FinancialAnalytic.Server/ # Backend API and logic
@@ -26,9 +26,9 @@ The repository includes multiple components:
 ├── MLAnalyticsApp/ # Machine Learning analytics logic
 ├── *.sln # Visual Studio solution file
 └── .idea, .vs # Editor and IDE config folders
+```
 
-
-💡 This structure is based on typical .NET (C#) solutions with separate client, server, shared, and analytics modules. :contentReference[oaicite:3]{index=3}
+💡 This structure is based on typical .NET (C#) solutions with separate client, server, shared, and analytics modules.
 
 ## 🛠️ Features
 
@@ -46,8 +46,6 @@ The `MLAnalyticsApp` (Machine Learning Analytics App) component is responsible f
 2. **Training or loading ML models**  
 3. **Generating predictions and insights**  
 4. **Exporting results to the web UI**
-
-> _Detail your ML models, data sources, metrics, and evaluation methodologies here._
 
 ## 🚀 Getting Started
 
