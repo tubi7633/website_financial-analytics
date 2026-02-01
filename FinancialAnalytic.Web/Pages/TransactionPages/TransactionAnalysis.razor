@@ -1,0 +1,124 @@
+﻿@page "/transactions/analysis/{UserId:int}"
+@using FinancialAnalytic.Web.Pages.AnalyticsPages
+
+<MudPaper Class="p-5 mx-auto my-4" Elevation="2" MaxWidth="1200px">
+    <MudText Typo="Typo.h5" Class="mb-2">Analytics Overview</MudText>
+    <MudDivider Class="mb-4" />
+    
+    <MudGrid>
+        <!-- Left Column: Net Balance + Income Card -->
+        <MudItem xs="12" md="6">
+            <MudStack Spacing="10">
+
+                <!-- Net Balance Block -->
+                <MudPaper Class="p-4 d-flex align-items-center justify-space-between bg-blue-50 rounded-lg shadow-sm">
+                    <MudIcon Icon="@Icons.Material.Filled.AccountBalanceWallet" Size="Size.Large" Color="Color.Primary" />
+                    <div>
+                        <MudText Typo="Typo.h6">Net Balance</MudText>
+                        <MudText Typo="Typo.h4" Color="@(netBalance<0 ? Color.Error : Color.Success)" Class="font-bold">
+                            @netBalance.ToString("C")
+                        </MudText>
+                    </div>
+                </MudPaper>
+
+                <!-- Income & Expenses Card -->
+                <MudPaper Class="p-4">
+                    <MudText Typo="Typo.h6" Class="mb-2 font-bold text-secondary">Income & Expenses</MudText>
+                    <MudText>Income: @income.ToString("C")</MudText>
+                    <MudText>Expense: @expense.ToString("C")</MudText>
+                    <MudText>Savings: @totalAmount.ToString("C")</MudText>
+
+                    <MudText>Rating: <MudRating MaxValue="5"
+                                                SelectedValue="@savingPrediction"
+                                                ReadOnly="true"
+                                                Size="Size.Small"
+                                                Color="Color.Warning"
+                                                Class="mt-2" /></MudText>
+                </MudPaper>
+                
+                <MudPaper>
+                    <MudText Typo="Typo.h6">Advisory Tips</MudText>
+                    @if (adviceMessages?.Any() == true)
+                    {
+                        <MudList T="string" Dense="true">
+                            @foreach (var msg in adviceMessages)
+                            {
+                                <MudListItem T="string">
+                                    <MudListItemText>💡 @msg</MudListItemText>
+                                </MudListItem>
+                            }
+                        </MudList>
+                    }
+                </MudPaper>
+
+            </MudStack>
+        </MudItem>
+
+        <!-- Right Column: Pie Chart -->
+        <MudItem xs="12" md="6">
+            <MudPaper Class="p-4 h-full d-flex flex-column align-items-center justify-center">
+                <MudText Typo="Typo.h6" Class="mb-3">Expense Breakdown</MudText>
+                <MudChart ChartType="ChartType.Pie"
+                          InputData="@pieInputData"
+                          InputLabels="@pieInputLabels"
+                          Width="100%"
+                          Height="350px" />
+            </MudPaper>
+        </MudItem>
+    </MudGrid>
+
+    <MudDivider Class="my-4" />
+
+    <MudPaper Class="p-4">
+        <MudText Typo="Typo.h6">Transaction Trends</MudText>
+        @if (chartLabels?.Length > 0)
+        {
+            <MudChart ChartType="ChartType.Line"
+                      XAxisLabels="@chartLabels"
+                      ChartSeries="@series"
+                      Width="100%"
+                      Height="300px" />
+        }
+        else
+        {
+            <MudText>No transaction data available.</MudText>
+        }
+    </MudPaper>
+    
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Loan Recovery Plan</MudText>
+    @if (loanRecoveries.Any())
+    {
+        <MudTable Items="loanRecoveries" Hover="true" Dense="true">
+            <HeaderContent>
+                <MudTh>Loan</MudTh>
+                <MudTh>Monthly</MudTh>
+                <MudTh>Total Paid</MudTh>
+                <MudTh>Payoff Date</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd>@context.Type</MudTd>
+                <MudTd>@context.MonthlyPayment.ToString("C")</MudTd>
+                <MudTd>@context.TotalPaid.ToString("C")</MudTd>
+                <MudTd>@context.PayoffDate.ToShortDateString()</MudTd>
+            </RowTemplate>
+        </MudTable>
+    }
+    else
+    {
+        <MudText>No active loans found.</MudText>
+    }
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Investment Forecast</MudText>
+    <MudText>@investmentRecommendation</MudText>
+    @if (investmentProjection?.OriginalAmount > 0)
+    {
+        <InvestmentChart Investment="@investmentProjection" />
+    }
+    else
+    {
+        <MudText>Loading projection...</MudText>
+    }
+</MudPaper>
+

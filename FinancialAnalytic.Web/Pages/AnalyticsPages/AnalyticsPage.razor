@@ -1,0 +1,53 @@
+﻿@page "/recommendation/{userId:int}"
+@using FinancialAnalytic.Web.Pages.AnalyticsPages;
+
+<h3>AnalyticsPage</h3>
+
+<MudPaper Class="pa-4 mx-auto" MaxWidth="600px">
+    <MudText Typo="Typo.h5">Analytics Predictions</MudText>
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Income Analysis</MudText>
+    <MudText>Income Progress: @incomePrediction</MudText>
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Expense Analysis</MudText>
+    <MudText>Expense Progress: @expensePrediction</MudText>
+    
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Saving Analysis</MudText>
+    <MudText>Calculated saving per month: </MudText><MudText Color="@GetTextColor(calculatedSaving)">@calculatedSaving</MudText>
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Investment Recommendation</MudText>
+    <MudText>@investmentRecommendation</MudText>
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Investment Analysis</MudText>
+    @foreach (var investment in investmentProjections)
+    {
+        <InvestmentChart Investment="investment" />
+    }
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Loan Recovery</MudText>
+    <MudTable Items="loanRecoveries">
+        <HeaderContent>
+            <MudTh>Loan</MudTh>
+            <MudTh>Monthly Payment</MudTh>
+            <MudTh>Total Payment</MudTh>
+            <MudTh>Pay off date</MudTh>
+        </HeaderContent>
+        <RowTemplate>
+            <MudTd>@context.Type</MudTd>
+            <MudTd>@context.MonthlyPayment.ToString("C")</MudTd>
+            <MudTd>@context.TotalPaid.ToString("C")</MudTd>
+            <MudTd>@context.PayoffDate</MudTd>
+        </RowTemplate>
+    </MudTable>
+
+    <MudDivider Class="my-4" />
+    <MudText Typo="Typo.h6">Goal Analysis</MudText>
+
+</MudPaper>
+

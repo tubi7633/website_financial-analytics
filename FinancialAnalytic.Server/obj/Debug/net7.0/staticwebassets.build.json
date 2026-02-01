@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AErVWjzvds9OwgiNpCjyO9UCEUOvKpeIdQ+hR/GNAS4=",
+  "Source": "FinancialAnalytic.Server",
+  "BasePath": "_content/FinancialAnalytic.Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

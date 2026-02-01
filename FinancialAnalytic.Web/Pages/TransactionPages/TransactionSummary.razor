@@ -1,0 +1,57 @@
+﻿@page "/transactions-summary/{userId:int}"
+@using FinancialAnalytic.Shared.Models.SideModels
+
+<PageTitle>Transaction Summary</PageTitle>
+
+<MudPaper Class="p-6 mb-4" Elevation="2">
+    <MudText Typo="Typo.h6">Account Overview</MudText>
+    <MudText>Loans: <strong>@totalLoan.ToString("C")</strong></MudText>
+    <MudText>Savings: <strong>@totalSaving.ToString("C")</strong></MudText>
+</MudPaper>
+
+<MudTabs Rounded="true" Elevation="0">
+    <MudTabPanel Text="Account Transactions">
+        <MudPaper Class="p-4">
+            <MudTable Items="accountTransactions" Hover="true" Bordered="true" Striped="true" Dense="true">
+                <HeaderContent>
+                    <MudTh>Account Number</MudTh>
+                    <MudTh>Transaction Type</MudTh>
+                    <MudTh>Amount</MudTh>
+                    <MudTh>Currency</MudTh>
+                    <MudTh>Date</MudTh>
+                </HeaderContent>
+                <RowTemplate>
+                    <MudTd>@context.AccountId</MudTd>
+                    <MudTd>@context.AccountTransactionType</MudTd>
+                    <MudTd>@(context.IsCredit ? context.Amount : -context.Amount)</MudTd>
+                    <MudTd>@context.Currency</MudTd>
+                    <MudTd>@context.TransactionDate.ToString("g")</MudTd>
+                </RowTemplate>
+            </MudTable>
+        </MudPaper>
+    </MudTabPanel>
+
+    <MudTabPanel Text="Card Transactions">
+        <MudPaper Class="p-4">
+            <MudTable Items="cardTransactions" Hover="true" Bordered="true" Striped="true" Dense="true">
+                <HeaderContent>
+                    <MudTh>Card Number</MudTh>
+                    <MudTh>Transaction Type</MudTh>
+                    <MudTh>Category</MudTh>
+                    <MudTh>Amount</MudTh>
+                    <MudTh>Currency</MudTh>
+                    <MudTh>Date</MudTh>
+                </HeaderContent>
+                <RowTemplate>
+                    <MudTd>@context.CardId</MudTd>
+                    <MudTd>@context.CardTransactionType</MudTd>
+                    <MudTd>@(MCCCode.FromCode(context.MCC).Description)</MudTd>
+                    <MudTd>@(context.IsCredit ? context.Amount : -context.Amount)</MudTd>
+                    <MudTd>@context.Currency</MudTd>
+                    <MudTd>@context.TransactionDate.ToString("g")</MudTd>
+                </RowTemplate>
+            </MudTable>
+        </MudPaper>
+    </MudTabPanel>
+</MudTabs>
+

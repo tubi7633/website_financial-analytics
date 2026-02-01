@@ -1,0 +1,48 @@
+﻿@page "/saving/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Saving Page</h3>
+
+<MudButton OnClick="AddSaving" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Saving
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToInvestments">Next</MudButton>
+
+@if (savings.Count == 0)
+{
+    <MudText>No saving records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Saving Records</MudText>
+
+        <MudTable Items="savings" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Type</MudTh>
+                <MudTh>Amount</MudTh>
+                <MudTh>Interest Rate</MudTh>
+                <MudTh>Start Date</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Type">@context.Type</MudTd>
+                <MudTd DataLabel="Amount">@context.Amount.ToString("C")</MudTd>
+                <MudTd DataLabel="Interest Rate">@context.InterestRate.ToString("C")</MudTd>
+                <MudTd DataLabel="Start Date">@context.StartDate.ToShortDateString()</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditSaving(context.SavingId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteSaving(context.SavingId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

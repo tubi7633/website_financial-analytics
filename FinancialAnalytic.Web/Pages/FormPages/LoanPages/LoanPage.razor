@@ -1,0 +1,52 @@
+﻿@page "/loan/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Loan Page</h3>
+
+<MudButton OnClick="AddLoan" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Loan
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToGoals">Next</MudButton>
+
+@if (loans.Count == 0)
+{
+    <MudText>No loan records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Loan Records</MudText>
+
+        <MudTable Items="loans" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Type</MudTh>
+                <MudTh>Initial Amount</MudTh>
+                <MudTh>Interest Rate</MudTh>
+                <MudTh>Monthly Term</MudTh>
+                <MudTh>Start Date</MudTh>
+                <MudTh>Remaining Amount</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Type">@context.Type</MudTd>
+                <MudTd DataLabel="Initial Amount">@context.InitialAmount.ToString("C")</MudTd>
+                <MudTd DataLabel="Interest Rate">@context.InterestRate.ToString()</MudTd>
+                <MudTd DataLabel="Monthly Term">@context.MonthsTerm.ToString()</MudTd>
+                <MudTd DataLabel="Start Date">@context.StartDate.ToShortDateString()</MudTd>
+                <MudTd DataLabel="Remaining Amount">@context.RemainingAmount.ToString("C")</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditLoan(context.LoanId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteLoan(context.LoanId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

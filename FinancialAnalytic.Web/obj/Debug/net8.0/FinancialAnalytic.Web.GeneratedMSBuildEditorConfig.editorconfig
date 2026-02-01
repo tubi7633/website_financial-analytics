@@ -1,0 +1,190 @@
+is_global = true
+build_property.MudDebugAnalyzer = 
+build_property.MudAllowedAttributePattern = 
+build_property.MudIllegalParameters = 
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FinancialAnalytic.Web
+build_property.RootNamespace = FinancialAnalytic.Web
+build_property.ProjectDir = C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Web
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/App.razor]
+build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/AdminPages/FinancialRuleAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5QYWdlc1xGaW5hbmNpYWxSdWxlQWRkUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/AdminPages/FinancialRuleEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5QYWdlc1xGaW5hbmNpYWxSdWxlRWRpdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/AdminPages/FinancialRulePage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW5QYWdlc1xGaW5hbmNpYWxSdWxlUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/AnalyticsPages/AnalyticsPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5hbHl0aWNzUGFnZXNcQW5hbHl0aWNzUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/AnalyticsPages/InvestmentChart.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQW5hbHl0aWNzUGFnZXNcSW52ZXN0bWVudENoYXJ0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/ExpensePages/ExpenseAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEV4cGVuc2VQYWdlc1xFeHBlbnNlQWRkUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/ExpensePages/ExpenseEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEV4cGVuc2VQYWdlc1xFeHBlbnNlRWRpdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/ExpensePages/ExpensePage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEV4cGVuc2VQYWdlc1xFeHBlbnNlUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/GoalPages/GoalAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEdvYWxQYWdlc1xHb2FsQWRkUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/GoalPages/GoalEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEdvYWxQYWdlc1xHb2FsRWRpdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/GoalPages/GoalPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEdvYWxQYWdlc1xHb2FsUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/IncomePages/IncomeAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEluY29tZVBhZ2VzXEluY29tZUFkZFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/IncomePages/IncomeEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEluY29tZVBhZ2VzXEluY29tZUVkaXRQYWdlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/IncomePages/IncomePage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEluY29tZVBhZ2VzXEluY29tZVBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/InvestmentPages/InvestmentAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEludmVzdG1lbnRQYWdlc1xJbnZlc3RtZW50QWRkUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/InvestmentPages/InvestmentEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEludmVzdG1lbnRQYWdlc1xJbnZlc3RtZW50RWRpdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/InvestmentPages/InvestmentPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXEludmVzdG1lbnRQYWdlc1xJbnZlc3RtZW50UGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/LoanPages/LoanAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXExvYW5QYWdlc1xMb2FuQWRkUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/LoanPages/LoanEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXExvYW5QYWdlc1xMb2FuRWRpdFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/LoanPages/LoanPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXExvYW5QYWdlc1xMb2FuUGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/SavingPages/SavingAddPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXFNhdmluZ1BhZ2VzXFNhdmluZ0FkZFBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/SavingPages/SavingEditPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXFNhdmluZ1BhZ2VzXFNhdmluZ0VkaXRQYWdlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/FormPages/SavingPages/SavingPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9ybVBhZ2VzXFNhdmluZ1BhZ2VzXFNhdmluZ1BhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/HomePage/MainPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZVBhZ2VcTWFpblBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/KYCFormPages/AccountInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcS1lDRm9ybVBhZ2VzXEFjY291bnRJbmZvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/KYCFormPages/CardInfo.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcS1lDRm9ybVBhZ2VzXENhcmRJbmZvLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/KYCFormPages/IdentityVerification.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcS1lDRm9ybVBhZ2VzXElkZW50aXR5VmVyaWZpY2F0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/KYCFormPages/KYCSuccess.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcS1lDRm9ybVBhZ2VzXEtZQ1N1Y2Nlc3MucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/RegistrationPages/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVnaXN0cmF0aW9uUGFnZXNcTG9naW4ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/RegistrationPages/SignUp.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVnaXN0cmF0aW9uUGFnZXNcU2lnblVwLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/TransactionPages/CurrencyAnalysis.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhbnNhY3Rpb25QYWdlc1xDdXJyZW5jeUFuYWx5c2lzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/TransactionPages/TransactionAnalysis.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhbnNhY3Rpb25QYWdlc1xUcmFuc2FjdGlvbkFuYWx5c2lzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/TransactionPages/TransactionPage.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhbnNhY3Rpb25QYWdlc1xUcmFuc2FjdGlvblBhZ2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/TransactionPages/TransactionSummary.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVHJhbnNhY3Rpb25QYWdlc1xUcmFuc2FjdGlvblN1bW1hcnkucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Shared/SurveyPrompt.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFN1cnZleVByb21wdC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Shared/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-7z7i7co6mt
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Shared/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE5hdk1lbnUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-yofsz3a1j6
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/tugbe/Desktop/koopbank_staj/FinancialAnalyticSolution/FinancialAnalytic.Web/Pages/_Host.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX0hvc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

@@ -1,0 +1,18 @@
+﻿@page "/saving/add/{id:int}"
+@inject NavigationManager Navigation
+
+<h3>Add Saving</h3>
+
+<MudPaper Class="pa-4 mx-auto mt-10" MaxWidth="400px">
+    <MudText Typo="Typo.h5">Saving</MudText>
+    <EditForm Model="saving" OnValidSubmit="HandleValidSubmit">
+        <MudTextField @bind-Value="saving.Type" Label="Type" Required="true" />
+        <MudTextField @bind-Value="saving.Amount" Label="Amount" Required="true" />
+        <MudTextField @bind-Value="saving.InterestRate" Label="Interest Rate" Required="true" />
+        <MudTextField @bind-Value="saving.StartDate" Label="Start Date" Required="true" />
+
+        <MudButton ButtonType="@ButtonType.Submit" Color="Color.Primary" Variant="Variant.Filled">Add</MudButton>
+        <MudButton Color="Color.Secondary" Variant="Variant.Outlined" Class="mt-2 ml-2" OnClick="GoBack">Cancel</MudButton>
+    </EditForm>
+</MudPaper>
+

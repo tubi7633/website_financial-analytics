@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\scopedcss\\bundle\\FinancialAnalytic.App.styles.css",
+      "PackagePath": "staticwebassets\\FinancialAnalytic.App.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\tugbe\\Desktop\\koopbank_staj\\FinancialAnalyticSolution\\FinancialAnalytic.App\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.FinancialAnalytic.App.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.build.FinancialAnalytic.App.props",
+      "PackagePath": "build\\FinancialAnalytic.App.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildMultiTargeting.FinancialAnalytic.App.props",
+      "PackagePath": "buildMultiTargeting\\FinancialAnalytic.App.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildTransitive.FinancialAnalytic.App.props",
+      "PackagePath": "buildTransitive\\FinancialAnalytic.App.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

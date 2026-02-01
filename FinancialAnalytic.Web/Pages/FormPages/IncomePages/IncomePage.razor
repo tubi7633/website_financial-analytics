@@ -1,0 +1,53 @@
+﻿@page "/income/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Income Page</h3>
+
+<MudButton OnClick="AddIncome" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Income
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToExpenses">Next</MudButton>
+
+@if (showAlert)
+{
+    <MudAlert Severity="Severity.Warning" Elevation="4">
+        You must enter at least one income before continuing to expenses.
+    </MudAlert>
+}
+
+@if (incomes.Count == 0)
+{
+    <MudText>No income records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Income Records</MudText>
+
+        <MudTable Items="incomes" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Source</MudTh>
+                <MudTh>Amount</MudTh>
+                <MudTh>Received At</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Source">@context.Source</MudTd>
+                <MudTd DataLabel="Amount">@context.Amount.ToString("C")</MudTd>
+                <MudTd DataLabel="Received At">@context.ReceivedAt.ToShortDateString()</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditIncome(context.IncomeId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteIncome(context.IncomeId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

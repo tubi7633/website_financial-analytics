@@ -1,0 +1,34 @@
+﻿@page "/home"
+@inject NavigationManager Navigation
+
+<MudContainer MaxWidth="MaxWidth.Medium" Class="mt-12 ">
+    <MudPaper Elevation="3" Class="p-5 rounded-2xl shadow-lg text-center bg-gradient-to-tr from-blue-50 to-white">
+        <MudText Typo="Typo.h4" Class="mb-4 font-semibold text-primary">Welcome to Financial Analytics</MudText>
+        <MudText Typo="Typo.subtitle1" Class="mb-6 text-gray-600">
+            Analyze your transactions, forecast your savings, and manage your finances intelligently.
+        </MudText>
+
+        <MudGrid GutterSize="3">
+            <MudItem xs="12" sm="6">
+                <MudButton Color="Color.Primary"
+                           Variant="Variant.Filled"
+                           FullWidth="true"
+                           Size="Size.Large"
+                           StartIcon="@Icons.Material.Filled.Analytics"
+                           OnClick="HandleStartAnalytics">
+                    View Transactions
+                </MudButton>
+            </MudItem>
+            <MudItem xs="12" sm="6">
+                <MudButton Color="Color.Secondary"
+                           Variant="Variant.Filled"
+                           FullWidth="true"
+                           Size="Size.Large"
+                           StartIcon="@Icons.Material.Filled.Edit"
+                           OnClick="HandleManualData">
+                    Manually Insert Data
+                </MudButton>
+            </MudItem>
+        </MudGrid>
+    </MudPaper>
+</MudContainer>

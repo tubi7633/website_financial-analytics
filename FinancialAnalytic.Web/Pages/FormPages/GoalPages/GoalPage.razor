@@ -1,0 +1,55 @@
+﻿@page "/goal/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Goal Page</h3>
+
+<MudButton OnClick="AddGoal" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Goal
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToRecommendations">Next</MudButton>
+
+@if (showAlert)
+{
+    <MudAlert Severity="Severity.Warning" Elevation="4">
+        You must enter at least one goal before continuing to analytics.
+    </MudAlert>
+}
+
+@if (goals.Count == 0)
+{
+    <MudText>No goal records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Goal Records</MudText>
+
+        <MudTable Items="goals" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Goal</MudTh>
+                <MudTh>Target Amount</MudTh>
+                <MudTh>Target Date</MudTh>
+                <MudTh>Current Balance</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Goal">@context.GoalName</MudTd>
+                <MudTd DataLabel="Target Amount">@context.TargetAmount.ToString("C")</MudTd>
+                <MudTd DataLabel="Target Date">@context.TargetDate.ToShortDateString()</MudTd>
+                <MudTd DataLabel="Balance">@context.Balance.ToString("C")</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditGoal(context.GoalId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteGoal(context.GoalId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

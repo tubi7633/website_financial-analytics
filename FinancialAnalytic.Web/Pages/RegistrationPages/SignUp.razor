@@ -1,0 +1,23 @@
+﻿@page "/signup"
+@using FinancialAnalytic.Shared.Models
+@using FinancialAnalytic.Client.Services;
+@inject NavigationManager NavigationManager
+
+<MudPaper Class="pa-4 mx-auto mt-10" MaxWidth="400px">
+    <MudText Typo="Typo.h5">Sign Up</MudText>
+
+    <EditForm Model="newUser" OnValidSubmit="HandleValidSubmit">
+         
+        <MudTextField @bind-Value="newUser.Name" Label="Full Name" Required="true" />
+        <MudTextField @bind-Value="newUser.Email" Label="Email" Required="true" />
+        <MudTextField @bind-Value="newUser.Password" Label="Password" InputType="InputType.Password" Required="true" />
+        <MudDatePicker @bind-Value="newUser.DateOfBirth" Label="Date of Birth" Required="true" />
+
+        <MudButton ButtonType=@ButtonType.Submit Color="Color.Primary" Variant="Variant.Filled" >Register</MudButton>
+
+        @if (!string.IsNullOrEmpty(errorMessage))
+        {
+            <MudText Color="Color.Error">@errorMessage</MudText>
+        }
+    </EditForm>
+</MudPaper>

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "FinancialAnalytic.Client/1.0.0": {
+        "dependencies": {
+          "FinancialAnalytic.Shared": "1.0.0"
+        },
+        "runtime": {
+          "FinancialAnalytic.Client.dll": {}
+        }
+      },
+      "FinancialAnalytic.Shared/1.0.0": {
+        "runtime": {
+          "FinancialAnalytic.Shared.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FinancialAnalytic.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FinancialAnalytic.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

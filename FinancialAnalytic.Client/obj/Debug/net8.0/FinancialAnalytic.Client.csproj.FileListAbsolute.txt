@@ -1,0 +1,15 @@
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\bin\Debug\net8.0\FinancialAnalytic.Client.deps.json
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\bin\Debug\net8.0\FinancialAnalytic.Client.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\bin\Debug\net8.0\FinancialAnalytic.Client.pdb
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\bin\Debug\net8.0\FinancialAnalytic.Shared.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\bin\Debug\net8.0\FinancialAnalytic.Shared.pdb
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.csproj.AssemblyReference.cache
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.AssemblyInfoInputs.cache
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.AssemblyInfo.cs
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.csproj.CoreCompileInputs.cache
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\Financia.F5471441.Up2Date
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\refint\FinancialAnalytic.Client.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\FinancialAnalytic.Client.pdb
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Client\obj\Debug\net8.0\ref\FinancialAnalytic.Client.dll

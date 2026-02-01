@@ -1,0 +1,58 @@
+﻿@page "/kyc/identity/{UserId:int}"
+@using FinancialAnalytic.Shared.Services
+@using FinancialAnalytic.Shared.ViewModels
+@inject NavigationManager NavigationManager
+@inject HttpClient Http
+
+<MudPaper Class="p-4 mx-auto mt-5" MaxWidth="400px">
+    <MudText Typo="Typo.h5">Identity Verification</MudText>
+
+    <EditForm EditContext="@editContext" OnValidSubmit="HandleValidSubmit">
+        <MudText Typo="Typo.h6">KYC Verification</MudText>
+
+        <MudText Typo="Typo.subtitle2" Class="mt-4">Upload ID</MudText>
+        <InputFile OnChange="OnIdFileChange" accept="image/*" />
+
+        <MudPaper Class="my-3" />
+
+        <MudText Typo="Typo.subtitle2">Upload Selfie</MudText>
+        <InputFile OnChange="OnSelfieFileChange" accept="image/*" />
+
+        <MudPaper Class="my-4" />
+
+        <MudButton Variant="Variant.Filled" Color="Color.Primary" ButtonType="ButtonType.Submit">
+            Submit KYC
+        </MudButton>
+    </EditForm>
+</MudPaper>
+
+@code {
+    [Parameter] public int UserId { get; set; }
+
+    [Inject] public IKYCService KYCService { get; set; }
+
+    private IdentityVerificationViewModel model = new();
+
+    private EditContext editContext;
+
+    protected override void OnInitialized()
+    {
+        editContext = new EditContext(model);
+    }
+
+    private async Task OnIdFileChange(InputFileChangeEventArgs e)
+    {
+        model.UploadedID = e.File;
+    }
+
+    private async Task OnSelfieFileChange(InputFileChangeEventArgs e)
+    {
+        model.Selfie = e.File;
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        //await KYCService.SubmitIdentityAsync(model);
+        //NavigationManager.NavigateTo($"/kyc/cardinfo/{UserId}");
+    }
+}

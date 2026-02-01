@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\FinancialAnalytic.Server.props" />
+</Project>

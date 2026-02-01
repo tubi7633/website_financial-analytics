@@ -1,0 +1,12 @@
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\bin\Debug\net7.0\FinancialAnalytic.Shared.deps.json
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\bin\Debug\net7.0\FinancialAnalytic.Shared.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\bin\Debug\net7.0\FinancialAnalytic.Shared.pdb
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.AssemblyInfoInputs.cache
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.AssemblyInfo.cs
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.csproj.CoreCompileInputs.cache
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\refint\FinancialAnalytic.Shared.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.pdb
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\ref\FinancialAnalytic.Shared.dll
+C:\Users\tugbe\Desktop\koopbank_staj\FinancialAnalyticSolution\FinancialAnalytic.Shared\obj\Debug\net7.0\FinancialAnalytic.Shared.csproj.AssemblyReference.cache

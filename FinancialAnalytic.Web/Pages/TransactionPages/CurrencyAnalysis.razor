@@ -1,0 +1,52 @@
+﻿@page "/currency-analysis/{UserId:int}/{NetBalance:decimal}"
+
+<MudPaper Class="p-5 mx-auto my-4" Elevation="3" MaxWidth="800px">
+    <MudText Typo="Typo.h5" Class="mb-4">Currency Profit Analyzer</MudText>
+
+    <MudGrid GutterSize="2">
+        <MudItem xs="12" sm="6">
+            <MudTextField Label="From Currency" @bind-Value="TargetCurrency" />
+        </MudItem>
+        <MudItem xs="12" sm="6">
+            <MudTextField Label="To Currency" @bind-Value="BaseCurrency" />
+        </MudItem>
+        <MudItem xs="12" sm="12">
+            <MudSlider @bind-Value="Percentage"
+                       Min="0"
+                       Max="100"
+                       Step="5"
+                       Label="Conversion Percentage"
+                       ValueLabelPlacement="ValueLabelPlacement.Always" />
+        </MudItem>
+        <MudItem xs="12" sm="12">
+            <MudDatePicker Label="Conversion Date" @bind-Date="PastDate" />
+        </MudItem>
+        <MudItem xs="12">
+            <MudButton Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       OnClick="CalculateProfit"
+                       StartIcon="@Icons.Material.Filled.Calculate">
+                Analyze
+            </MudButton>
+        </MudItem>
+    </MudGrid>
+
+    @if (ResultVisible)
+    {
+        <MudDivider Class="my-4" />
+        <MudAlert Severity="@(ProfitOrLoss >= 1 ? Severity.Success : Severity.Error)">
+            Profit/Loss: <strong>@ProfitOrLoss.ToString("C2")</strong>
+        </MudAlert>
+
+        @if (HistoricalData.Any())
+        {
+            <MudText Typo="Typo.h6" Class="mt-4">Historical Exchange Trends</MudText>
+            <MudChart ChartType="ChartType.Line"
+                      ChartSeries="@series"
+                      ChartOptions="@options"
+                      XAxisLabels="@xAxisLabels"
+                      Width="100%"
+                      Height="300px" />
+        }
+    }
+</MudPaper>

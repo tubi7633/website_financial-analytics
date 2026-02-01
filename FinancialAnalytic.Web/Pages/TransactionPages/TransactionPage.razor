@@ -1,0 +1,68 @@
+﻿@page "/transactions/{UserId:int}"
+@using FinancialAnalytic.Shared.Models
+@using FinancialAnalytic.Shared.Services
+
+<MudContainer MaxWidth="MaxWidth.False" Class="min-h-screen p-6 bg-gray-100">
+    <MudPaper Class="p-6 rounded-xl shadow-lg bg-white">
+        <MudTabs Rounded="true" Elevation="0" Centered="true" Color="Color.Primary">
+            <MudTabPanel Text="Transaction Summary">
+                <TransactionSummary UserId="@UserId" />
+            </MudTabPanel>
+
+            <MudTabPanel Text="Transaction Analysis">
+                <TransactionAnalysis UserId="@UserId" />
+            </MudTabPanel>
+
+            <MudTabPanel Text="Currency Exchange">
+                <CurrencyAnalysis UserId="@UserId" NetBalance="@netBalance" />
+            </MudTabPanel>
+        </MudTabs>
+    </MudPaper>
+</MudContainer>
+
+
+@code {
+    [Parameter] public int UserId { get; set; }
+    private decimal netBalance;
+    
+    [Inject] ITransactionService TransactionService { get; set; }
+    [Inject] ILoanService LoanService { get; set; }
+    [Inject] ISavingService SavingService { get; set; }
+
+    private List<Transaction> transactions = new List<Transaction>();
+    private List<Loan> loans = new List<Loan>();
+    private List<Saving> savings = new List<Saving>();
+    private decimal totalAmount;
+    private decimal totalLoan;
+    private decimal totalSaving;
+
+    protected override async Task OnInitializedAsync()
+    {
+        transactions = await TransactionService.GetTransactionsByUserAsync(UserId);
+        loans = await LoanService.GetLoansByUserAsync(UserId);
+        savings = await SavingService.GetSavingsByUserAsync(UserId);
+
+        foreach (var transaction in transactions)
+        {
+            if (transaction.IsCredit)
+            {
+                totalAmount += transaction.Amount;
+            }
+            else
+            {
+                totalAmount -= transaction.Amount;
+            }
+        }
+        foreach(var loan in loans)
+        {
+            totalLoan += loan.RemainingAmount;
+        }
+        foreach (var saving in savings)
+        {
+            totalSaving += saving.Amount;
+        }
+
+        netBalance = totalAmount + totalSaving - totalLoan;
+    }
+
+}

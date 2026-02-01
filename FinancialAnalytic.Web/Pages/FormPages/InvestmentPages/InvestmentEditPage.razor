@@ -1,0 +1,23 @@
+﻿@page "/investment/edit/{userId:int}/{investmentId:int}"
+
+<h3>Edit Investment</h3>
+
+@if (investment == null)
+{
+    <MudText Color="Color.Warning">Loading...</MudText>
+}
+else
+{
+    <MudPaper Class="pa-4 mx-auto mt-10" MaxWidth="400px">
+        <MudText Typo="Typo.h5">Investment</MudText>
+        <EditForm Model="investment" OnValidSubmit="UpdateInvestment">
+            <MudTextField @bind-Value="investment.Type" Label="Type" Required="true" />
+            <MudTextField @bind-Value="investment.Amount" Label="Amount" Required="true" />
+            <MudTextField @bind-Value="investment.InvestmentDate" Label="Investment Date" Required="true" />
+            <MudTextField @bind-Value="investment.CurrentValue" Label="Current Value" Required="true" />
+
+            <MudButton ButtonType="@ButtonType.Submit" Color="Color.Primary" Variant="Variant.Filled" Class="mt-2">Update</MudButton>
+            <MudButton Color="Color.Secondary" Variant="Variant.Outlined" Class="mt-2 ml-2" OnClick="GoBack">Cancel</MudButton>
+        </EditForm>
+    </MudPaper>
+}

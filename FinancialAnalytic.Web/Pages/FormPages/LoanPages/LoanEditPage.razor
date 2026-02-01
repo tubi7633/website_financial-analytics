@@ -1,0 +1,25 @@
+﻿@page "/loan/edit/{userId:int}/{loanId:int}"
+
+<h3>Edit Loan</h3>
+
+@if (loan == null)
+{
+    <MudText Color="Color.Warning">Loading...</MudText>
+}
+else
+{
+    <MudPaper Class="pa-4 mx-auto mt-10" MaxWidth="400px">
+        <MudText Typo="Typo.h5">Loan</MudText>
+        <EditForm Model="loan" OnValidSubmit="UpdateLoan">
+            <MudTextField @bind-Value="loan.Type" Label="Type" Required="true" />
+            <MudTextField @bind-Value="loan.InitialAmount" Label=" Initial Amount" Required="true" />
+            <MudTextField @bind-Value="loan.InterestRate" Label="Interest Rate" Required="true" />
+            <MudTextField @bind-Value="loan.MonthsTerm" Label="Monthly Term" Required="true" />
+            <MudTextField @bind-Value="loan.StartDate" Label="Start Date" Required="true" />
+            <MudTextField @bind-Value="loan.RemainingAmount" Label="Remaining Amount" Required="true" />
+
+            <MudButton ButtonType="@ButtonType.Submit" Color="Color.Primary" Variant="Variant.Filled" Class="mt-2">Update</MudButton>
+            <MudButton Color="Color.Secondary" Variant="Variant.Outlined" Class="mt-2 ml-2" OnClick="GoBack">Cancel</MudButton>
+        </EditForm>
+    </MudPaper>
+}

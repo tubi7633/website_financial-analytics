@@ -1,0 +1,4 @@
+Using stock market,StockMarket
+Mutually funding,MutualFund
+Deposit,FixedDeposit
+Emergency funding,EmergencyFund

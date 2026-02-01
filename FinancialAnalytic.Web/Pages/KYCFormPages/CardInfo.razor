@@ -1,0 +1,64 @@
+﻿@page "/kyc/cardinfo/{UserId:int}"
+@using FinancialAnalytic.Shared.Models
+@using FinancialAnalytic.Shared.Services
+@using FinancialAnalytic.Shared.ViewModels
+@using FinancialAnalytic.Shared.Models.SideModels
+@inject NavigationManager NavigationManager
+
+<MudPaper Class="p-6 mx-auto mt-5" MaxWidth="400px">
+    <MudText Typo="Typo.h5" Class="mb-4">Card Information</MudText>
+
+    <EditForm Model="card" OnValidSubmit="HandleValidSubmit">
+        <MudSelect T="CardTypes" Label="Card Type" @bind-Value="cardType" Required="true">
+            <MudSelectItem Value="CardTypes.Classic">Classic</MudSelectItem>
+            <MudSelectItem Value="CardTypes.Gold">Gold</MudSelectItem>
+            <MudSelectItem Value="CardTypes.JobWorld">Job World</MudSelectItem>
+            <MudSelectItem Value="CardTypes.Student">Student</MudSelectItem>
+        </MudSelect>
+
+        <MudPaper Class="my-4" />
+
+        <MudSelect T="CardSpecs" Label="Card Specification" @bind-Value="cardSpec" Required="true">
+            <MudSelectItem Value="CardSpecs.Primary">Primary</MudSelectItem>
+            <MudSelectItem Value="CardSpecs.Additional">Additional</MudSelectItem>
+        </MudSelect>
+
+        <MudPaper Class="my-4" />
+        <MudButton Color="Color.Primary" Variant="Variant.Filled" ButtonType="ButtonType.Submit">
+            Submit Card Info
+        </MudButton>
+    </EditForm>
+</MudPaper>
+
+@code {
+    [Parameter] public int UserId { get; set; }
+    [Inject] public IKYCService KYCService { get; set; }
+    private Card card = new();
+
+    private CardTypes cardType;
+    private CardSpecs cardSpec;
+
+    private async Task HandleValidSubmit()
+    {
+        card.UserId = UserId;
+        card.CardType = cardType.ToString();
+        card.CardSpecification = cardSpec.ToString();
+        await KYCService.AddCardAsync(card);
+        NavigationManager.NavigateTo($"/kyc/accountinfo/{UserId}");
+    }
+
+    private enum CardTypes
+    {
+        Classic,
+        Gold,
+        JobWorld,
+        Student
+    }
+
+    private enum CardSpecs
+    {
+        Primary,
+        Additional
+    }
+
+}

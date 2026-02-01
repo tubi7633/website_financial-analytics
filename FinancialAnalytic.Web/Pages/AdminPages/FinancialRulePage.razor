@@ -1,0 +1,44 @@
+﻿@page "/admin/financial-rules"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Rule Page</h3>
+
+<MudButton OnClick="AddRule" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Rule
+</MudButton>
+
+@if (rules.Count == 0)
+{
+    <MudText>No rules found.</MudText>
+}
+else
+{
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Financial Rules</MudText>
+
+        <MudTable Items="rules" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Feature</MudTh>
+                <MudTh>Threshold</MudTh>
+                <MudTh>Comparison</MudTh>
+                <MudTh>Advice</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Feature">@context.Feature</MudTd>
+                <MudTd DataLabel="Threshold">@context.Threshold.ToString()</MudTd>
+                <MudTd DataLabel="Comparison">@context.Comparison</MudTd>
+                <MudTd DataLabel="Advice">@context.Advice</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditRule(context.Id))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteRule(context.Id))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

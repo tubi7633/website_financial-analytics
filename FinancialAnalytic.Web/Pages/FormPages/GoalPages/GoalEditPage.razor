@@ -1,0 +1,23 @@
+﻿@page "/goal/edit/{userId:int}/{goalId:int}"
+
+<h3>Edit Goal</h3>
+
+@if (goal == null)
+{
+    <MudText Color="Color.Warning">Loading...</MudText>
+}
+else
+{
+    <MudPaper Class="pa-4 mx-auto mt-10" MaxWidth="400px">
+        <MudText Typo="Typo.h5">Goal</MudText>
+        <EditForm Model="goal" OnValidSubmit="UpdateGoal">
+            <MudTextField @bind-Value="goal.GoalName" Label="Name" Required="true" />
+            <MudTextField @bind-Value="goal.TargetAmount" Label=" Target Amount" Required="true" />
+            <MudTextField @bind-Value="goal.TargetDate" Label="Target Date" Required="true" />
+            <MudTextField @bind-Value="goal.Balance" Label="Balance" Required="true" />
+
+            <MudButton ButtonType="@ButtonType.Submit" Color="Color.Primary" Variant="Variant.Filled" Class="mt-2">Update</MudButton>
+            <MudButton Color="Color.Secondary" Variant="Variant.Outlined" Class="mt-2 ml-2" OnClick="GoBack">Cancel</MudButton>
+        </EditForm>
+    </MudPaper>
+}

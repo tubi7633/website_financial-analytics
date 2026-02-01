@@ -1,0 +1,55 @@
+﻿@page "/expense/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Expense Page</h3>
+
+<MudButton OnClick="AddExpense" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Expense
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToSavings">Next</MudButton>
+
+@if (showAlert)
+{
+    <MudAlert Severity="Severity.Warning" Elevation="4">
+        You must enter at least one expense before continuing to savings.
+    </MudAlert>
+}
+
+@if (expenses.Count == 0)
+{
+    <MudText>No expense records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Expense Records</MudText>
+
+        <MudTable Items="expenses" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Category</MudTh>
+                <MudTh>Description</MudTh>
+                <MudTh>Amount</MudTh>
+                <MudTh>Expense Date</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Category">@context.Category</MudTd>
+                <MudTd DataLabel="Description">@context.Description</MudTd>
+                <MudTd DataLabel="Amount">@context.Amount.ToString("C")</MudTd>
+                <MudTd DataLabel="Expense Date">@context.ExpenseDate.ToShortDateString()</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditExpense(context.ExpenseId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteExpense(context.ExpenseId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+

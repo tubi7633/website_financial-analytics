@@ -1,0 +1,54 @@
+﻿@page "/kyc/accountinfo/{UserId:int}"
+@using FinancialAnalytic.Shared.Models
+@using FinancialAnalytic.Shared.Models.SideModels
+@using FinancialAnalytic.Shared.Services
+@using FinancialAnalytic.Shared.ViewModels
+@inject HttpClient Http
+@inject NavigationManager NavigationManager
+
+<MudPaper Class="p-6 mx-auto mt-5" MaxWidth="400px">
+    <MudText Typo="Typo.h5" Class="mb-4">Account Information</MudText>
+
+    <EditForm Model="account" OnValidSubmit="HandleValidSubmit">
+
+        <MudSelect T="Types" Label="Account Type" @bind-Value="type" Required="true">
+            <MudSelectItem Value="Types.Saving">Savings</MudSelectItem>
+            <MudSelectItem Value="Types.Current">Current</MudSelectItem>
+            <MudSelectItem Value="Types.Credit">Credit</MudSelectItem>
+        </MudSelect>
+
+        <MudPaper Class="my-4" />
+        <MudButton Color="Color.Primary" Variant="Variant.Filled" ButtonType="ButtonType.Submit">
+            Submit Account Info
+        </MudButton>
+    </EditForm>
+</MudPaper>
+
+@code {
+    [Parameter] 
+    public int UserId { get; set; }
+
+    [Inject] public IKYCService KYCService { get; set; } 
+
+    private Account account = new();
+
+    private string accountType = "Saving";
+
+    private Types type;
+
+    private async Task HandleValidSubmit()
+    {
+        account.UserId = UserId;
+        account.AccountType = type.ToString();
+        await KYCService.AddAccountAsync(account);
+        NavigationManager.NavigateTo("/kyc/success");
+    }
+
+    private enum Types
+    {
+        Saving,
+        Current,
+        Credit
+    };
+}
+    

@@ -1,0 +1,104 @@
+﻿@using MudBlazor
+@using FinancialAnalytic.Shared.MLModels
+@using Microsoft.AspNetCore.Components
+
+<MudPaper Class="pa-4 my-3" Elevation="4" Style="background-color: #f9f9f9;">
+    <MudText Typo="Typo.h6" Color="Color.Primary" Class="mb-2">
+        📈 @Investment.InvestmentType Forecast
+    </MudText>
+
+    <MudChart ChartType="ChartType.Line" ChartSeries="@_series" XAxisLabels="@_xAxisLabels" Width="100%" Height="@_height"/>
+
+    <MudText Typo="Typo.body2" Color="Color.Error" Class="mt-2">
+        Growth Rate: @((Investment.GrowthRate * 100).ToString("F1"))% | Duration: @Years years
+    </MudText>
+
+    <MudText Typo="Typo.body1" Class="mt-4">💰 Investment Amount: @SelectedAmount.ToString("C")</MudText>
+
+    <MudSlider T="float"
+               @bind-Value="SelectedAmount"
+               Min="0"
+               Max="@maxValue"
+               Step="100"
+               ValueLabelFormat="$0"
+               Immediate="true" />
+
+
+</MudPaper>
+
+@code {
+    [Parameter] public InvestmentProjection Investment { get; set; }
+
+    private List<ChartSeries> ChartData = new();
+
+    private int Years = 5; // Adjust this if dynamic duration is needed
+
+    //chart init
+    private int _index = -1; //default value cannot be 0 -> first selectedindex is 0.
+    private ChartOptions _options = new ChartOptions();
+    private string _width = "800px";
+    private string _height = "500px";
+    private List<ChartSeries> _series = new List<ChartSeries>();
+    private string[] _xAxisLabels;
+
+    private float maxValue;
+    private float _selectedAmount;
+    private float SelectedAmount
+    {
+        get => _selectedAmount;
+        set
+        {
+            if (_selectedAmount != value)
+            {
+                _selectedAmount = value;
+                Investment.OriginalAmount = value;
+                BuildChart();
+            }
+        }
+    }
+
+
+    protected override void OnInitialized()
+    {
+        Years = Years == 0 ? 5 : Years;
+
+        var data = new List<double>();
+        var labels = new List<string>();
+
+        SelectedAmount = (float)(Investment.OriginalAmount > 0
+        ? Investment.OriginalAmount
+        : 1000);
+
+        maxValue = Investment.OriginalAmount;
+
+        BuildChart();
+    }
+
+    private void BuildChart()
+    {
+        var data = new List<double>();
+        var labels = new List<string>();
+
+        for (int year = 0; year <= Years; year++)
+        {
+            double futureValue = SelectedAmount * Math.Pow(1 + Investment.GrowthRate, year);
+            data.Add(Math.Round(futureValue, 2));
+            labels.Add($"Year {year}");
+        }
+
+        _xAxisLabels = labels.ToArray();
+
+        _series = new List<ChartSeries>
+        {
+            new ChartSeries
+            {
+                Name = "Predicted price",
+                Data = data.ToArray()
+            }
+        };
+
+        _options.YAxisTicks = (int)((data.Max() - data.Min())/10);
+    }
+
+
+}

@@ -1,0 +1,48 @@
+﻿@page "/investment/{id:int}"
+@inject NavigationManager Navigation
+@using FinancialAnalytic.Shared.Models;
+
+<h3>Investment Page</h3>
+
+<MudButton OnClick="AddInvestment" Variant="Variant.Filled" Color="Color.Primary" Class="mt-2">
+    Add Investment
+</MudButton>
+
+<MudButton OnClick="GoBack">Back</MudButton>
+<MudButton OnClick="MoveToLoans">Next</MudButton>
+
+@if (investments.Count == 0)
+{
+    <MudText>No investment records found.</MudText>
+}
+else
+{
+
+    <MudPaper Class="p-4 mt-4">
+        <MudText Typo="Typo.h5">Investment Records</MudText>
+
+        <MudTable Items="investments" Hover="true" Dense="true" Striped="true">
+            <HeaderContent>
+                <MudTh>Type</MudTh>
+                <MudTh>Amount</MudTh>
+                <MudTh>Investment Date</MudTh>
+                <MudTh>Current Value</MudTh>
+            </HeaderContent>
+            <RowTemplate>
+                <MudTd DataLabel="Type">@context.Type</MudTd>
+                <MudTd DataLabel="Amount">@context.Amount.ToString("C")</MudTd>
+                <MudTd DataLabel="Investment Date">@context.InvestmentDate.ToShortDateString()</MudTd>
+                <MudTd DataLabel="Current Value">@context.CurrentValue.ToString("C")</MudTd>
+                <MudTd>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => EditInvestment(context.InvestmentId))">
+                        Edit
+                    </MudButton>
+                    <MudButton Variant="Variant.Text" Color="Color.Primary" Size="Size.Small" OnClick="@(() => DeleteInvestment(context.InvestmentId))">Delete</MudButton>
+                </MudTd>
+            </RowTemplate>
+        </MudTable>
+
+    </MudPaper>
+}
+
+
