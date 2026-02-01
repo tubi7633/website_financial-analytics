@@ -13,6 +13,8 @@ This project provides a full-stack financial analytics web application designed 
 
 The codebase includes backend services, frontend UI, and shared components that work together to support the analytics workflow.
 
+---
+
 ## 🧱 Project Structure
 
 The repository includes multiple components:
@@ -30,13 +32,17 @@ The repository includes multiple components:
 
 💡 This structure is based on typical .NET (C#) solutions with separate client, server, shared, and analytics modules.
 
+---
+
 ## 🛠️ Features
 
-- 🔹 **User financial profiling**  
-- 🔹 **Interactive analytics dashboard**  
-- 🔹 **Machine Learning-driven insights & recommendations**  
-- 🔹 **Modular architecture for scalable development**  
-- 🔹 **Clean separation between client UI and server logic**
+🔹 **User financial profiling**  
+🔹 **Interactive analytics dashboard**  
+🔹 **Machine Learning-driven insights & recommendations**  
+🔹 **Modular architecture for scalable development**  
+🔹 **Clean separation between client UI and server logic**
+
+---
 
 ## 🧠 Machine Learning
 
@@ -46,33 +52,3 @@ The `MLAnalyticsApp` (Machine Learning Analytics App) component is responsible f
 2. **Training or loading ML models**  
 3. **Generating predictions and insights**  
 4. **Exporting results to the web UI**
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-Make sure you have installed:
-
-- [.NET SDK](https://dotnet.microsoft.com/)  
-- Node.js & npm/yarn (if applicable for frontend)  
-- Database software (SQL Server, SQLite, etc.) if required
-
-### Clone Repository
-
-```bash
-git clone https://github.com/tubi7633/website_financial-analytics.git
-cd website_financial-analytics
-dotnet build
-dotnet run --project FinancialAnalytic.Server
-
-cd FinancialAnalytic.Client
-npm install
-npm start
-```
-Replace with your actual commands if the web UI uses a different framework.
-
-📊 Usage
-- Open the app in your browser at http://localhost:PORT
-- Input your financial details
-- View analytics reports & recommendations
-- Explore visualization dashboards and insights
